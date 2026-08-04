@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+   
+<style>
+    .box {
+        border: 2px solid black;
+        width: 220px;
+        padding: 15px;
+        box-shadow: 5px 5px 10px rgb(255, 251, 251);
+        margin: 100px auto;
+        background-color: #111111;
+        border-radius: 10px;
+        boarder-shadow: 5px 5px 10px rgb(255, 254, 254);
+    }
+input {
+    width: 200px;
+    height: 35px;
+    font-size: 18px;
+}
+
+button {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+    color: white;
+    background-color: #db7918;
+    border-radius: 5px;
+    border: none;
+    shadow: 2px 2px 5px gray;
+}
+</style>
+</head>
+<body>
+
+    <div class="box" style="color: #f5ecec;">
+        <h2>Simple Calculator</h2>
+        <input type="text" id="display" readonly>
+        <br><br>
+        <button id="btn7" onclick="displayData('7')">7</button>
+    <button id="btn8" onclick="displayData('8')">8</button>
+    <button id="btn9" onclick="displayData('9')">9</button>
+    <button id="remove" onclick="removeLastChar()"style="font-weight:bold;color:red;">X</button><br><br>
+
+    <button id="btn4" onclick="displayData('4')">4</button>
+    <button id="btn5" onclick="displayData('5')">5</button>
+    <button id="btn6" onclick="displayData('6')">6</button>
+    <button id="btnMultiply" onclick="displayData('*')">*</button><br><br>
+
+    <button id="btn1" onclick="displayData('1')">1</button>
+    <button id="btn2" onclick="displayData('2')">2</button>
+    <button id="btn3" onclick="displayData('3')">3</button>
+    <button id="btnSubtract" onclick="displayData('-') ">-</button><br><br>
+
+    <button id="btn0" onclick="displayData('0')">0</button>
+    <button id="btnAdd" onclick="displayData('+') ">+</button>
+     <button id="btnClear" onclick="clearDisplay()" style="font-weight:bold;color:rgb(238, 8, 8);">AC</button>
+    <button id="btnequals" onclick="displayResult()">=</button>
+
+</div>
+
+</body>
+
+<script src="cal.js"> </script>
+</html>
